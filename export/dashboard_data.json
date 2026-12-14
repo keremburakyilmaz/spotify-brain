@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T13:29:11.016786",
+  "generated_at": "2026-12-14T01:15:30.879393",
   "next_prediction": {
     "mood_cluster_id": 1,
     "mood_label": "High energy, positive",
-    "confidence": 0.5406449117426294,
+    "confidence": 0.6603557642794157,
     "cluster_centroid": {
       "valence": 0.6701233681462141,
       "energy": 0.7585026109660578,
@@ -18,29 +18,35 @@
     "validation_reliability": 0.6335877862595419,
     "validation_log_loss": 0.8507939944543846,
     "predictability": "medium",
-    "normalized_entropy": 0.9032183912419003,
+    "normalized_entropy": 0.7948199201637235,
     "abstained": false,
     "context_level": null,
-    "switch_probability": 0.7101434482098473,
+    "switch_probability": 0.8075511066583745,
     "recent_window_size": 3,
     "mood_distribution": [
       {
         "mood_cluster_id": 1,
         "mood_label": "High energy, positive",
-        "probability": 0.5406449117426294
+        "probability": 0.6603557642794157
       },
       {
         "mood_cluster_id": 0,
         "mood_label": "High energy, negative",
-        "probability": 0.28985655179015274
+        "probability": 0.1924488933416255
       },
       {
         "mood_cluster_id": 2,
         "mood_label": "Medium energy, negative, acoustic",
-        "probability": 0.16949853646721794
+        "probability": 0.14719534237895887
       }
     ],
     "recommended_tracks": [
+      {
+        "track_id": "74eICpWmMuVmBtaOr3YqPN",
+        "track_name": "EL D\u00cdA DEL AMIGO",
+        "artist_name": "CA7RIEL & Paco Amoroso",
+        "image_url": "https://i.scdn.co/image/ab67616d00001e02bc685f62e450d0384f9cb2e0"
+      },
       {
         "track_id": "2Zom0cHy98xMHYtSFu64yX",
         "track_name": "Life of a Boss",
@@ -48,10 +54,10 @@
         "image_url": "https://i.scdn.co/image/ab67616d00001e02710f3ce6cc18b236a7b3bebf"
       },
       {
-        "track_id": "03zWQa4ZQEMofug2Gmh6io",
-        "track_name": "Basic Being Basic",
-        "artist_name": "Djo",
-        "image_url": "https://i.scdn.co/image/ab67616d00001e02d0d6dbc0889f8de773c6d1cb"
+        "track_id": "7p9nV83OAXMpeAXx9SXW5i",
+        "track_name": "Menina de Vermelho",
+        "artist_name": "MC Menor JP, RAMONMIX, The Ironix",
+        "image_url": "https://i.scdn.co/image/ab67616d00001e02ff9efa742106d47f8136d55e"
       }
     ]
   },
@@ -65,17 +71,17 @@
     "6": 0.03125,
     "7": 0.4375,
     "8": 0.46875,
-    "9": 0.25,
+    "9": 0.21875,
     "10": 0.21875,
     "11": 0.15625,
-    "12": 0.1875,
+    "12": 0.15625,
     "13": 0.25,
     "14": 0.21875,
-    "15": 0.1875,
+    "15": 0.21875,
     "16": 0.15625,
     "17": 0.15625,
     "18": 0.125,
-    "19": 0.09375,
+    "19": 0.0625,
     "20": 0.0625,
     "21": 0.09375,
     "22": 0.09375,
@@ -91,7 +97,7 @@
       "probability": 0.4375
     },
     {
-      "hour": 9,
+      "hour": 13,
       "probability": 0.25
     }
   ],
@@ -111,7 +117,7 @@
     "12": 0.44329896907216493,
     "13": 0.422680412371134,
     "14": 0.4948453608247423,
-    "15": 0.3917525773195876,
+    "15": 0.4020618556701031,
     "16": 0.5257731958762887,
     "17": 0.6082474226804123,
     "18": 0.4329896907216495,
@@ -159,8 +165,22 @@
       }
     }
   ],
-  "mood_trajectory": null,
+  "mood_trajectory": [
+    {
+      "time": "2026-12-13T12:45:00+00:00",
+      "valence": 0.338,
+      "energy": 0.656
+    }
+  ],
   "recently_played": [
+    {
+      "track_id": "0EfsDEYaSjGYd66Pr881nq",
+      "track_name": "Cry Baby",
+      "artist_name": "The Neighbourhood",
+      "played_at": "2026-12-13T12:48:52.927000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e025260c62db020e5861a51556d",
+      "mood_cluster_id": 0
+    },
     {
       "track_id": "0pxPNTroZcxXA0w6IDgMQJ",
       "track_name": "A Little Death",
@@ -351,14 +371,6 @@
       "artist_name": "Thousand Foot Krutch",
       "played_at": "2026-12-10T06:35:44.372000+00:00",
       "image_url": "https://i.scdn.co/image/ab67616d00001e021a2e4290b83a4c810d019fcd",
-      "mood_cluster_id": 0
-    },
-    {
-      "track_id": "11LmqTE2naFULdEP94AUBa",
-      "track_name": "Heart-Shaped Box",
-      "artist_name": "Nirvana",
-      "played_at": "2026-12-10T06:31:13+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e02aca059cebc1841277db22d1c",
       "mood_cluster_id": 0
     }
   ],
@@ -3130,51 +3142,51 @@
   "drift": {
     "feature_drift": {
       "session_duration": {
-        "recent_mean": 16.380729333333335,
-        "recent_std": 25.172734115320214,
-        "prior_mean": 23.591425084175082,
-        "prior_std": 40.89929909908913,
-        "mean_pct_change": -30.564901124513323,
-        "std_pct_change": -38.451918077293314
+        "recent_mean": 15.750701282051283,
+        "recent_std": 24.884094043513187,
+        "prior_mean": 24.437236140350873,
+        "prior_std": 41.53265586008179,
+        "mean_pct_change": -35.546306498861156,
+        "std_pct_change": -40.08547363947897
       },
       "sessions_per_day": {
-        "recent_mean": 3.5714285714285716,
-        "recent_std": 1.178030178747903,
-        "prior_mean": 3.413793103448276,
-        "prior_std": 1.5203729437964555,
-        "mean_pct_change": 4.617604617604625,
-        "std_pct_change": -22.517025605158665
+        "recent_mean": 3.25,
+        "recent_std": 1.3919410907075054,
+        "prior_mean": 3.392857142857143,
+        "prior_std": 1.5431712643191644,
+        "mean_pct_change": -4.210526315789473,
+        "std_pct_change": -9.799960452113567
       },
       "tracks_per_day": {
-        "recent_mean": 11.285714285714286,
-        "recent_std": 5.649634266652911,
-        "prior_mean": 13.89655172413793,
-        "prior_std": 10.86070051587836,
-        "mean_pct_change": -18.787663948954265,
-        "std_pct_change": -47.980940470707786
+        "recent_mean": 10.0,
+        "recent_std": 6.284902544988268,
+        "prior_mean": 14.107142857142858,
+        "prior_std": 10.994606748357143,
+        "mean_pct_change": -29.113924050632917,
+        "std_pct_change": -42.836495303232354
       },
       "start_hour_entropy": {
-        "recent": 3.5238561897747243,
-        "prior": 3.937021225003088,
-        "change": -0.41316503522836356,
-        "pct_change": -10.494356306855813
+        "recent": 3.6235166412180164,
+        "prior": 3.9411349746526083,
+        "change": -0.3176183334345919,
+        "pct_change": -8.059057491746737
       },
       "drift_summary": {
         "drift_detected": true,
         "threshold": 20.0,
-        "max_pct_change": 30.564901124513323
+        "max_pct_change": 35.546306498861156
       }
     },
     "label_drift": {
       "session_start_rate": {
-        "recent": 3.5714285714285716,
-        "prior": 3.413793103448276,
-        "pct_change": 4.617604617604625
+        "recent": 3.25,
+        "prior": 3.392857142857143,
+        "pct_change": -4.210526315789473
       },
       "days_with_sessions": {
-        "recent": 1.0,
-        "prior": 0.9666666666666667,
-        "pct_change": 3.448275862068965
+        "recent": 1.1428571428571428,
+        "prior": 0.9333333333333333,
+        "pct_change": 22.448979591836725
       },
       "per_hour_frequency": {
         "0": {
@@ -3199,13 +3211,13 @@
         },
         "4": {
           "recent": 4.0,
-          "prior": 14.0,
-          "pct_change": -71.42857142857143
+          "prior": 13.0,
+          "pct_change": -69.23076923076923
         },
         "5": {
           "recent": 4.0,
-          "prior": 13.0,
-          "pct_change": -69.23076923076923
+          "prior": 12.0,
+          "pct_change": -66.66666666666666
         },
         "6": {
           "recent": 2.0,
@@ -3214,8 +3226,8 @@
         },
         "7": {
           "recent": 2.0,
-          "prior": 9.0,
-          "pct_change": -77.77777777777779
+          "prior": 8.0,
+          "pct_change": -75.0
         },
         "8": {
           "recent": 0.0,
@@ -3238,9 +3250,9 @@
           "pct_change": -71.42857142857143
         },
         "12": {
-          "recent": 0.0,
+          "recent": 1.0,
           "prior": 7.0,
-          "pct_change": -100.0
+          "pct_change": -85.71428571428571
         },
         "13": {
           "recent": 0.0,
@@ -3254,8 +3266,8 @@
         },
         "15": {
           "recent": 2.0,
-          "prior": 2.0,
-          "pct_change": 0.0
+          "prior": 1.0,
+          "pct_change": 100.0
         },
         "16": {
           "recent": 1.0,
@@ -3299,12 +3311,12 @@
         }
       },
       "drift_summary": {
-        "drift_detected": false,
+        "drift_detected": true,
         "threshold": 20.0,
-        "max_pct_change": 4.617604617604625
+        "max_pct_change": 22.448979591836725
       }
     },
     "overall_drift_detected": true,
-    "detection_date": "2026-12-13T13:29:11.002720"
+    "detection_date": "2026-12-14T01:15:30.865198"
   }
 }
