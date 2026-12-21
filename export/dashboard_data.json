@@ -1,81 +1,87 @@
 {
-  "generated_at": "2026-12-21T15:58:21.484442",
+  "generated_at": "2026-12-21T22:55:52.433745",
   "next_prediction": {
-    "mood_cluster_id": 1,
-    "mood_label": "High energy, positive",
-    "confidence": 0.5871193714647308,
+    "mood_cluster_id": 0,
+    "mood_label": "High energy, negative",
+    "confidence": 0.65340294339484,
     "cluster_centroid": {
-      "valence": 0.6701803174603174,
-      "energy": 0.7594755555555556,
-      "danceability": 0.6217466666666667,
-      "acousticness": 0.07858157422222273,
-      "instrumentalness": 0.06360378257777793,
-      "tempo_norm": 0.5113140139682539
+      "valence": 0.2602676371022337,
+      "energy": 0.6064353419092756,
+      "danceability": 0.48835071090047394,
+      "acousticness": 0.11195009153689925,
+      "instrumentalness": 0.1292497065267435,
+      "tempo_norm": 0.4622940907244414
     },
     "model_version": "91e032d0",
     "prediction_source": "two_stage_model",
     "confidence_kind": "calibrated_model_probability",
     "validation_reliability": 0.6144578313253012,
     "validation_log_loss": 0.8603275506549624,
-    "predictability": "low",
-    "normalized_entropy": 0.8756350293133175,
-    "abstained": true,
+    "predictability": "medium",
+    "normalized_entropy": 0.7185458761946801,
+    "abstained": false,
     "context_level": null,
-    "switch_probability": 0.4128806285352692,
+    "switch_probability": 0.3465970566051601,
     "recent_window_size": 3,
     "mood_distribution": [
       {
-        "mood_cluster_id": 1,
-        "mood_label": "High energy, positive",
-        "probability": 0.5871193714647308
-      },
-      {
         "mood_cluster_id": 0,
         "mood_label": "High energy, negative",
-        "probability": 0.22721171419380573
+        "probability": 0.65340294339484
+      },
+      {
+        "mood_cluster_id": 1,
+        "mood_label": "High energy, positive",
+        "probability": 0.2959906318124742
       },
       {
         "mood_cluster_id": 2,
         "mood_label": "Medium energy, negative, acoustic",
-        "probability": 0.18566891434146343
+        "probability": 0.05060642479268588
       }
     ],
     "recommended_tracks": [
       {
-        "track_id": "5oQpH1uuZte4axR411rIlN",
-        "track_name": "SPECIALZ",
-        "artist_name": "King Gnu",
-        "image_url": "https://i.scdn.co/image/ab67616d00001e02bd626097eb1af7ddfeaaeadc"
+        "track_id": "0X1u5nJ5DOVWt3kXAs7X2o",
+        "track_name": "Usta",
+        "artist_name": "przy\u0142u",
+        "image_url": "https://i.scdn.co/image/ab67616d00001e027431596b4c0bf7b094633d05"
       },
       {
-        "track_id": "30cSNer6TV8x2utjULVeQ5",
-        "track_name": "SOS",
-        "artist_name": "Rihanna",
-        "image_url": "https://i.scdn.co/image/ab67616d00001e02d744a51e193d52170070062b"
+        "track_id": "6IyoLWzljeR3ldQo4KWHT6",
+        "track_name": "Out th\u00eb way",
+        "artist_name": "Yeat",
+        "image_url": "https://i.scdn.co/image/ab67616d00001e028373f87eba4f2880e92fb962"
+      },
+      {
+        "track_id": "5qyFts6geTWeNbMeYQcPai",
+        "track_name": "Ousado Amor",
+        "artist_name": "Isaias Saad",
+        "image_url": "https://i.scdn.co/image/ab67616d00001e020c2ff5bf8511e9acbb3fde82"
       }
     ]
   },
   "session_probs": {
-    "0": 0.125,
+    "0": 0.15625,
     "1": 0.15625,
     "2": 0.03125,
     "3": 0.03125,
     "4": 0.03125,
     "5": 0.03125,
     "6": 0.03125,
-    "7": 0.46875,
-    "8": 0.4375,
+    "7": 0.5,
+    "8": 0.46875,
     "9": 0.21875,
     "10": 0.25,
-    "11": 0.1875,
-    "12": 0.125,
+    "11": 0.15625,
+    "12": 0.15625,
     "13": 0.15625,
-    "14": 0.34375,
+    "14": 0.375,
     "15": 0.21875,
     "16": 0.125,
     "17": 0.15625,
-    "18": 0.21875,
-    "19": 0.1875,
+    "18": 0.25,
+    "19": 0.21875,
     "20": 0.0625,
     "21": 0.0625,
     "22": 0.09375,
@@ -84,15 +90,15 @@
   "top_hours": [
     {
       "hour": 7,
-      "probability": 0.46875
+      "probability": 0.5
     },
     {
       "hour": 8,
-      "probability": 0.4375
+      "probability": 0.46875
     },
     {
       "hour": 14,
-      "probability": 0.34375
+      "probability": 0.375
     }
   ],
   "session_actual": {
@@ -115,8 +121,8 @@
     "16": 0.5148514851485149,
     "17": 0.594059405940594,
     "18": 0.45544554455445546,
-    "19": 0.49504950495049505,
-    "20": 0.24752475247524752,
+    "19": 0.504950495049505,
+    "20": 0.25742574257425743,
     "21": 0.27722772277227725,
     "22": 0.21782178217821782,
     "23": 0.2871287128712871
@@ -160,16 +166,6 @@
     }
   ],
   "mood_trajectory": [
-    {
-      "time": "2026-12-20T21:00:00+00:00",
-      "valence": 0.52,
-      "energy": 0.788
-    },
-    {
-      "time": "2026-12-20T21:15:00+00:00",
-      "valence": 0.649,
-      "energy": 0.749
-    },
     {
       "time": "2026-12-21T04:30:00+00:00",
       "valence": 0.195,
@@ -254,9 +250,103 @@
       "time": "2026-12-21T15:45:00+00:00",
       "valence": 0.434,
       "energy": 0.866
+    },
+    {
+      "time": "2026-12-21T16:00:00+00:00",
+      "valence": 0.172,
+      "energy": 0.697
+    },
+    {
+      "time": "2026-12-21T16:30:00+00:00",
+      "valence": 0.4325,
+      "energy": 0.594
+    },
+    {
+      "time": "2026-12-21T16:45:00+00:00",
+      "valence": 0.8,
+      "energy": 0.425
+    },
+    {
+      "time": "2026-12-21T17:15:00+00:00",
+      "valence": 0.806,
+      "energy": 0.872
+    },
+    {
+      "time": "2026-12-21T17:30:00+00:00",
+      "valence": 0.625,
+      "energy": 0.7144999999999999
+    },
+    {
+      "time": "2026-12-21T17:45:00+00:00",
+      "valence": 0.243,
+      "energy": 0.564
     }
   ],
   "recently_played": [
+    {
+      "track_id": "3aMIgXaB04SzL68n4lMWLL",
+      "track_name": "Tom Tom",
+      "artist_name": "Holy Fuck",
+      "played_at": "2026-12-21T17:49:13.369000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02fdf976de3668b6f65c3f6f91",
+      "mood_cluster_id": 0
+    },
+    {
+      "track_id": "44Xyja7xYPlVC6v2CeweSi",
+      "track_name": "GOSSIP (feat. Tom Morello)",
+      "artist_name": "M\u00e5neskin, Tom Morello",
+      "played_at": "2026-12-21T17:38:55.999000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e0246e72dff16a10e1b5062fdf7",
+      "mood_cluster_id": 1
+    },
+    {
+      "track_id": "3uwnnTQcHM1rDqSfA4gQNz",
+      "track_name": "Cool for the Summer",
+      "artist_name": "Demi Lovato",
+      "played_at": "2026-12-21T17:33:16.559000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02ed164cf1c10f028e8f528784",
+      "mood_cluster_id": 0
+    },
+    {
+      "track_id": "2PnlsTsOTLE5jnBnNe2K0A",
+      "track_name": "The Emptiness Machine",
+      "artist_name": "Linkin Park",
+      "played_at": "2026-12-21T17:24:45.362000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02263d80522efd7277ab2bb822",
+      "mood_cluster_id": 1
+    },
+    {
+      "track_id": "6vN1m5odSN3tIFmcR6Y73v",
+      "track_name": "Headlock - 20th Anniversary Remaster",
+      "artist_name": "Imogen Heap",
+      "played_at": "2026-12-21T16:52:00.921000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02c8cb2bce57487ea8e70b0727",
+      "mood_cluster_id": 2
+    },
+    {
+      "track_id": "1ACA277B6f46DYCgZW8di3",
+      "track_name": "if u think i'm pretty",
+      "artist_name": "Artemas",
+      "played_at": "2026-12-21T16:41:07.685000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e0298921aa7be90fbd895fdbd3c",
+      "mood_cluster_id": 2
+    },
+    {
+      "track_id": "4Dku5HwdwweHyc9LrOL4AB",
+      "track_name": "Bang Bang Bang Bang - Remastered 2021",
+      "artist_name": "Sohodolls",
+      "played_at": "2026-12-21T16:38:52.485000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02e2db192cb38dcc2046d5e141",
+      "mood_cluster_id": 0
+    },
+    {
+      "track_id": "0uMZbmAAgOhdMrv25iPEH6",
+      "track_name": "Goth",
+      "artist_name": "Sidewalks and Skeletons",
+      "played_at": "2026-12-21T16:02:13.149000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02bbaf9de6c418a0aa6cb7b938",
+      "mood_cluster_id": 0
+    },
     {
       "track_id": "1lau6K2YSP5APtkzNJxVyB",
       "track_name": "dirty little secret",
@@ -392,77 +482,13 @@
       "played_at": "2026-12-21T11:35:49.422000+00:00",
       "image_url": "https://i.scdn.co/image/ab67616d00001e020df6a00937f62abc0e73c0ab",
       "mood_cluster_id": 1
-    },
-    {
-      "track_id": "0BxE4FqsDD1Ot4YuBXwAPp",
-      "track_name": "505",
-      "artist_name": "Arctic Monkeys",
-      "played_at": "2026-12-21T11:31:26.271000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e02b1f8da74f225fa1225cdface",
-      "mood_cluster_id": 0
-    },
-    {
-      "track_id": "5ncofiedz9Ej6YkvvXMKVn",
-      "track_name": "Not The Same Anymore",
-      "artist_name": "The Strokes",
-      "played_at": "2026-12-21T10:03:34.194000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e02e3f1ba3de4659708c25d0f39",
-      "mood_cluster_id": 0
-    },
-    {
-      "track_id": "0EfsDEYaSjGYd66Pr881nq",
-      "track_name": "Cry Baby",
-      "artist_name": "The Neighbourhood",
-      "played_at": "2026-12-21T09:58:02.927000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e025260c62db020e5861a51556d",
-      "mood_cluster_id": 0
-    },
-    {
-      "track_id": "5DbtYgRjkUIapSm2Ilr81D",
-      "track_name": "Oyunbozan",
-      "artist_name": "mor ve \u00f6tesi",
-      "played_at": "2026-12-21T09:54:13.717000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e027da7e8530ec24f3755115ca0",
-      "mood_cluster_id": 1
-    },
-    {
-      "track_id": "6UuVONmxXwTKN1ISepuAoQ",
-      "track_name": "Forget Her",
-      "artist_name": "Jeff Buckley",
-      "played_at": "2026-12-21T07:54:28.561000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e02afc2d1d2c8703a10aeded0af",
-      "mood_cluster_id": 0
-    },
-    {
-      "track_id": "1cwth5tNynCfH2ZYCmShDc",
-      "track_name": "Pembe Mezarl\u0131k",
-      "artist_name": "Model",
-      "played_at": "2026-12-21T06:47:46.125000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e023f5526e4e33d3ae8d79db0b1",
-      "mood_cluster_id": 1
-    },
-    {
-      "track_id": "1cwth5tNynCfH2ZYCmShDc",
-      "track_name": "Pembe Mezarl\u0131k",
-      "artist_name": "Model",
-      "played_at": "2026-12-21T06:29:03.964000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e023f5526e4e33d3ae8d79db0b1",
-      "mood_cluster_id": 1
-    },
-    {
-      "track_id": "38kjFXYgPvtuXCPbHPMGte",
-      "track_name": "Prey",
-      "artist_name": "The Neighbourhood",
-      "played_at": "2026-12-21T06:17:37.014000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e025260c62db020e5861a51556d",
-      "mood_cluster_id": 0
     }
   ],
   "metrics": {
     "latest": {
-      "run_at": "2026-12-21T06:03:47.043730",
-      "num_tracks": 4040,
-      "num_sessions": 1013,
+      "run_at": "2026-12-21T15:58:21.545517",
+      "num_tracks": 4066,
+      "num_sessions": 1018,
       "mood_model": {
         "train_accuracy": 0.6128417037507946,
         "val_accuracy": 0.6216867469879518,
@@ -532,46 +558,46 @@
       "drift": {
         "feature_drift": {
           "session_duration": {
-            "recent_mean": 24.39345376344086,
-            "recent_std": 27.112340329010152,
+            "recent_mean": 24.82843425925926,
+            "recent_std": 25.91369394424564,
             "prior_mean": 20.449720748299317,
             "prior_std": 37.73089011700083,
-            "mean_pct_change": 19.285021363773488,
-            "std_pct_change": -28.142855244239684
+            "mean_pct_change": 21.412094399010783,
+            "std_pct_change": -31.319685637181895
           },
           "sessions_per_day": {
-            "recent_mean": 3.875,
-            "recent_std": 1.7633419974582356,
+            "recent_mean": 4.5,
+            "recent_std": 1.8708286933869707,
             "prior_mean": 3.5,
             "prior_std": 1.5923926292577109,
-            "mean_pct_change": 10.714285714285714,
-            "std_pct_change": 10.73537801290956
+            "mean_pct_change": 28.57142857142857,
+            "std_pct_change": 17.485390161536476
           },
           "tracks_per_day": {
-            "recent_mean": 16.375,
-            "recent_std": 12.58905774869589,
+            "recent_mean": 19.625,
+            "recent_std": 12.06169038733792,
             "prior_mean": 12.821428571428571,
             "prior_std": 10.889226561241198,
-            "mean_pct_change": 27.715877437325908,
-            "std_pct_change": 15.610210494701452
+            "mean_pct_change": 53.06406685236769,
+            "std_pct_change": 10.767191035127844
           },
           "start_hour_entropy": {
-            "recent": 3.20372332630654,
+            "recent": 3.3571159756412006,
             "prior": 3.9362046475143404,
-            "change": -0.7324813212078003,
-            "pct_change": -18.60882212184654
+            "change": -0.5790886718731398,
+            "pct_change": -14.711853771089531
           },
           "drift_summary": {
             "drift_detected": true,
             "threshold": 20.0,
-            "max_pct_change": 27.715877437325908
+            "max_pct_change": 53.06406685236769
           }
         },
         "label_drift": {
           "session_start_rate": {
-            "recent": 3.875,
+            "recent": 4.5,
             "prior": 3.5,
-            "pct_change": 10.714285714285714
+            "pct_change": 28.57142857142857
           },
           "days_with_sessions": {
             "recent": 1.1428571428571428,
@@ -615,9 +641,9 @@
               "pct_change": -83.33333333333334
             },
             "7": {
-              "recent": 4.0,
+              "recent": 5.0,
               "prior": 7.0,
-              "pct_change": -42.857142857142854
+              "pct_change": -28.57142857142857
             },
             "8": {
               "recent": 1.0,
@@ -625,9 +651,9 @@
               "pct_change": -75.0
             },
             "9": {
-              "recent": 0.0,
+              "recent": 1.0,
               "prior": 4.0,
-              "pct_change": -100.0
+              "pct_change": -75.0
             },
             "10": {
               "recent": 0.0,
@@ -635,14 +661,14 @@
               "pct_change": -100.0
             },
             "11": {
-              "recent": 6.0,
+              "recent": 7.0,
               "prior": 6.0,
-              "pct_change": 0.0
+              "pct_change": 16.666666666666664
             },
             "12": {
-              "recent": 0.0,
+              "recent": 1.0,
               "prior": 6.0,
-              "pct_change": -100.0
+              "pct_change": -83.33333333333334
             },
             "13": {
               "recent": 1.0,
@@ -655,9 +681,9 @@
               "pct_change": -75.0
             },
             "15": {
-              "recent": 3.0,
+              "recent": 4.0,
               "prior": 3.0,
-              "pct_change": 0.0
+              "pct_change": 33.33333333333333
             },
             "16": {
               "recent": 4.0,
@@ -703,265 +729,14 @@
           "drift_summary": {
             "drift_detected": true,
             "threshold": 20.0,
-            "max_pct_change": 22.448979591836725
+            "max_pct_change": 28.57142857142857
           }
         },
         "overall_drift_detected": true,
-        "detection_date": "2026-12-21T06:03:47.043721"
+        "detection_date": "2026-12-21T15:58:21.545507"
       }
     },
     "history": [
-      {
-        "run_at": "2026-12-18T05:23:35.372895",
-        "num_tracks": 4008,
-        "num_sessions": 1003,
-        "mood_model": {
-          "train_accuracy": 0.614258434118396,
-          "val_accuracy": 0.6188118811881188,
-          "train_f1_macro": 0.5951890218253696,
-          "val_f1_macro": 0.452287840643117,
-          "train_roc_auc": 0.8009830570737565,
-          "val_roc_auc": 0.7062895844605522,
-          "val_top_k_accuracy": 1.0,
-          "val_top_k_k": 3,
-          "majority_val_accuracy": 0.551980198019802,
-          "persistence_val_accuracy": 0.5866336633663366,
-          "model_beats_baseline": true
-        },
-        "session_model": {
-          "train_roc_auc": 0.9946990481997087,
-          "val_roc_auc": 0.7351598173515982,
-          "train_accuracy": 0.9462242562929062,
-          "val_accuracy": 0.8260869565217391,
-          "n_features": 13,
-          "n_train": 1748,
-          "n_val": 437,
-          "val_pr_auc": 0.3175929354898017,
-          "val_f1": 0.11627906976744186,
-          "calibration_error": 0.19431646910673572,
-          "baseline_neg_pr_auc": 0.16475972540045766,
-          "baseline_hist_pr_auc": 0.3999389394239258,
-          "model_beats_neg": true,
-          "model_beats_hist": false,
-          "per_hour_metrics": {
-            "morning": {
-              "pr_auc": 0.44859189042548475,
-              "roc_auc": 0.7085326953748006,
-              "n_samples": 109,
-              "n_positive": 33
-            },
-            "afternoon": {
-              "pr_auc": 0.20932113331936064,
-              "roc_auc": 0.5323863636363636,
-              "n_samples": 108,
-              "n_positive": 20
-            },
-            "evening": {
-              "pr_auc": 0.288319201964027,
-              "roc_auc": 0.6558704453441295,
-              "n_samples": 108,
-              "n_positive": 13
-            },
-            "night": {
-              "pr_auc": 0.17951007326007323,
-              "roc_auc": 0.8050314465408805,
-              "n_samples": 112,
-              "n_positive": 6
-            }
-          },
-          "model_metadata": {
-            "training_date": "2026-12-18T05:23:35.337841",
-            "training_window_start": "2026-09-18T00:00:00",
-            "training_window_end": "2026-11-29T00:00:00",
-            "validation_window_start": "2026-11-29T00:00:00",
-            "validation_window_end": "2026-12-17T00:00:00",
-            "data_hash": "4f427c3a",
-            "version_hash": "c88f08bc",
-            "rolling_window_days": 90,
-            "model_beats_historical_baseline": false
-          }
-        },
-        "drift": {
-          "feature_drift": {
-            "session_duration": {
-              "recent_mean": 23.675284946236555,
-              "recent_std": 25.994107621577907,
-              "prior_mean": 22.908739333333333,
-              "prior_std": 40.94503223464217,
-              "mean_pct_change": 3.3460837881544228,
-              "std_pct_change": -36.51462411211586
-            },
-            "sessions_per_day": {
-              "recent_mean": 3.875,
-              "recent_std": 2.027159342528357,
-              "prior_mean": 3.5714285714285716,
-              "prior_std": 1.4742691028964496,
-              "mean_pct_change": 8.499999999999993,
-              "std_pct_change": 37.50266749439851
-            },
-            "tracks_per_day": {
-              "recent_mean": 16.25,
-              "recent_std": 12.244896896258457,
-              "prior_mean": 14.25,
-              "prior_std": 10.82861618912724,
-              "mean_pct_change": 14.035087719298245,
-              "std_pct_change": 13.079055369542697
-            },
-            "start_hour_entropy": {
-              "recent": 3.5230825046900924,
-              "prior": 3.974277162638773,
-              "change": -0.4511946579486805,
-              "pct_change": -11.352873478232805
-            },
-            "drift_summary": {
-              "drift_detected": false,
-              "threshold": 20.0,
-              "max_pct_change": 14.035087719298245
-            }
-          },
-          "label_drift": {
-            "session_start_rate": {
-              "recent": 3.875,
-              "prior": 3.5714285714285716,
-              "pct_change": 8.499999999999993
-            },
-            "days_with_sessions": {
-              "recent": 1.1428571428571428,
-              "prior": 0.9333333333333333,
-              "pct_change": 22.448979591836725
-            },
-            "per_hour_frequency": {
-              "0": {
-                "recent": 0.0,
-                "prior": 0.0,
-                "pct_change": 0.0
-              },
-              "1": {
-                "recent": 0.0,
-                "prior": 0.0,
-                "pct_change": 0.0
-              },
-              "2": {
-                "recent": 0.0,
-                "prior": 0.0,
-                "pct_change": 0.0
-              },
-              "3": {
-                "recent": 0.0,
-                "prior": 0.0,
-                "pct_change": 0.0
-              },
-              "4": {
-                "recent": 4.0,
-                "prior": 15.0,
-                "pct_change": -73.33333333333333
-              },
-              "5": {
-                "recent": 4.0,
-                "prior": 14.0,
-                "pct_change": -71.42857142857143
-              },
-              "6": {
-                "recent": 2.0,
-                "prior": 6.0,
-                "pct_change": -66.66666666666666
-              },
-              "7": {
-                "recent": 4.0,
-                "prior": 7.0,
-                "pct_change": -42.857142857142854
-              },
-              "8": {
-                "recent": 1.0,
-                "prior": 4.0,
-                "pct_change": -75.0
-              },
-              "9": {
-                "recent": 1.0,
-                "prior": 4.0,
-                "pct_change": -75.0
-              },
-              "10": {
-                "recent": 0.0,
-                "prior": 7.0,
-                "pct_change": -100.0
-              },
-              "11": {
-                "recent": 5.0,
-                "prior": 5.0,
-                "pct_change": 0.0
-              },
-              "12": {
-                "recent": 1.0,
-                "prior": 6.0,
-                "pct_change": -83.33333333333334
-              },
-              "13": {
-                "recent": 1.0,
-                "prior": 4.0,
-                "pct_change": -75.0
-              },
-              "14": {
-                "recent": 1.0,
-                "prior": 5.0,
-                "pct_change": -80.0
-              },
-              "15": {
-                "recent": 2.0,
-                "prior": 3.0,
-                "pct_change": -33.33333333333333
-              },
-              "16": {
-                "recent": 3.0,
-                "prior": 4.0,
-                "pct_change": -25.0
-              },
-              "17": {
-                "recent": 0.0,
-                "prior": 1.0,
-                "pct_change": -100.0
-              },
-              "18": {
-                "recent": 0.0,
-                "prior": 2.0,
-                "pct_change": -100.0
-              },
-              "19": {
-                "recent": 0.0,
-                "prior": 2.0,
-                "pct_change": -100.0
-              },
-              "20": {
-                "recent": 0.0,
-                "prior": 4.0,
-                "pct_change": -100.0
-              },
-              "21": {
-                "recent": 1.0,
-                "prior": 4.0,
-                "pct_change": -75.0
-              },
-              "22": {
-                "recent": 1.0,
-                "prior": 3.0,
-                "pct_change": -66.66666666666666
-              },
-              "23": {
-                "recent": 0.0,
-                "prior": 0.0,
-                "pct_change": 0.0
-              }
-            },
-            "drift_summary": {
-              "drift_detected": true,
-              "threshold": 20.0,
-              "max_pct_change": 22.448979591836725
-            }
-          },
-          "overall_drift_detected": true,
-          "detection_date": "2026-12-18T05:23:35.372886"
-        }
-      },
       {
         "run_at": "2026-12-18T06:59:53.921917",
         "num_tracks": 4009,
@@ -3220,52 +2995,303 @@
           "overall_drift_detected": true,
           "detection_date": "2026-12-21T05:41:02.437947"
         }
+      },
+      {
+        "run_at": "2026-12-21T06:03:47.043730",
+        "num_tracks": 4040,
+        "num_sessions": 1013,
+        "mood_model": {
+          "train_accuracy": 0.6128417037507946,
+          "val_accuracy": 0.6216867469879518,
+          "train_f1_macro": 0.5935420137080513,
+          "val_f1_macro": 0.4525839182048152,
+          "train_roc_auc": 0.7985341301949239,
+          "val_roc_auc": 0.7059501000843807,
+          "val_top_k_accuracy": 1.0,
+          "val_top_k_k": 3,
+          "majority_val_accuracy": 0.5590361445783133,
+          "persistence_val_accuracy": 0.5855421686746988,
+          "model_beats_baseline": true
+        },
+        "session_model": {
+          "train_roc_auc": 0.994601814235628,
+          "val_roc_auc": 0.7064102564102563,
+          "train_accuracy": 0.9490846681922197,
+          "val_accuracy": 0.8443935926773455,
+          "n_features": 13,
+          "n_train": 1748,
+          "n_val": 437,
+          "val_pr_auc": 0.22838583456759892,
+          "val_f1": 0.08108108108108109,
+          "calibration_error": 0.2309073865059088,
+          "baseline_neg_pr_auc": 0.13729977116704806,
+          "baseline_hist_pr_auc": 0.3607413949328618,
+          "model_beats_neg": true,
+          "model_beats_hist": false,
+          "per_hour_metrics": {
+            "morning": {
+              "pr_auc": 0.3452697175235998,
+              "roc_auc": 0.6821130676552364,
+              "n_samples": 109,
+              "n_positive": 26
+            },
+            "afternoon": {
+              "pr_auc": 0.16997739998651312,
+              "roc_auc": 0.5047554347826088,
+              "n_samples": 108,
+              "n_positive": 16
+            },
+            "evening": {
+              "pr_auc": 0.22501020077417633,
+              "roc_auc": 0.5989583333333333,
+              "n_samples": 108,
+              "n_positive": 12
+            },
+            "night": {
+              "pr_auc": 0.21308440663279374,
+              "roc_auc": 0.8647798742138365,
+              "n_samples": 112,
+              "n_positive": 6
+            }
+          },
+          "model_metadata": {
+            "training_date": "2026-12-21T05:41:02.411176",
+            "training_window_start": "2026-09-22T00:00:00",
+            "training_window_end": "2026-12-03T00:00:00",
+            "validation_window_start": "2026-12-03T00:00:00",
+            "validation_window_end": "2026-12-21T00:00:00",
+            "data_hash": "13d3e894",
+            "version_hash": "f6a696f8",
+            "rolling_window_days": 90,
+            "model_beats_historical_baseline": false
+          }
+        },
+        "drift": {
+          "feature_drift": {
+            "session_duration": {
+              "recent_mean": 24.39345376344086,
+              "recent_std": 27.112340329010152,
+              "prior_mean": 20.449720748299317,
+              "prior_std": 37.73089011700083,
+              "mean_pct_change": 19.285021363773488,
+              "std_pct_change": -28.142855244239684
+            },
+            "sessions_per_day": {
+              "recent_mean": 3.875,
+              "recent_std": 1.7633419974582356,
+              "prior_mean": 3.5,
+              "prior_std": 1.5923926292577109,
+              "mean_pct_change": 10.714285714285714,
+              "std_pct_change": 10.73537801290956
+            },
+            "tracks_per_day": {
+              "recent_mean": 16.375,
+              "recent_std": 12.58905774869589,
+              "prior_mean": 12.821428571428571,
+              "prior_std": 10.889226561241198,
+              "mean_pct_change": 27.715877437325908,
+              "std_pct_change": 15.610210494701452
+            },
+            "start_hour_entropy": {
+              "recent": 3.20372332630654,
+              "prior": 3.9362046475143404,
+              "change": -0.7324813212078003,
+              "pct_change": -18.60882212184654
+            },
+            "drift_summary": {
+              "drift_detected": true,
+              "threshold": 20.0,
+              "max_pct_change": 27.715877437325908
+            }
+          },
+          "label_drift": {
+            "session_start_rate": {
+              "recent": 3.875,
+              "prior": 3.5,
+              "pct_change": 10.714285714285714
+            },
+            "days_with_sessions": {
+              "recent": 1.1428571428571428,
+              "prior": 0.9333333333333333,
+              "pct_change": 22.448979591836725
+            },
+            "per_hour_frequency": {
+              "0": {
+                "recent": 0.0,
+                "prior": 0.0,
+                "pct_change": 0.0
+              },
+              "1": {
+                "recent": 0.0,
+                "prior": 0.0,
+                "pct_change": 0.0
+              },
+              "2": {
+                "recent": 0.0,
+                "prior": 0.0,
+                "pct_change": 0.0
+              },
+              "3": {
+                "recent": 0.0,
+                "prior": 0.0,
+                "pct_change": 0.0
+              },
+              "4": {
+                "recent": 4.0,
+                "prior": 14.0,
+                "pct_change": -71.42857142857143
+              },
+              "5": {
+                "recent": 4.0,
+                "prior": 15.0,
+                "pct_change": -73.33333333333333
+              },
+              "6": {
+                "recent": 1.0,
+                "prior": 6.0,
+                "pct_change": -83.33333333333334
+              },
+              "7": {
+                "recent": 4.0,
+                "prior": 7.0,
+                "pct_change": -42.857142857142854
+              },
+              "8": {
+                "recent": 1.0,
+                "prior": 4.0,
+                "pct_change": -75.0
+              },
+              "9": {
+                "recent": 0.0,
+                "prior": 4.0,
+                "pct_change": -100.0
+              },
+              "10": {
+                "recent": 0.0,
+                "prior": 7.0,
+                "pct_change": -100.0
+              },
+              "11": {
+                "recent": 6.0,
+                "prior": 6.0,
+                "pct_change": 0.0
+              },
+              "12": {
+                "recent": 0.0,
+                "prior": 6.0,
+                "pct_change": -100.0
+              },
+              "13": {
+                "recent": 1.0,
+                "prior": 4.0,
+                "pct_change": -75.0
+              },
+              "14": {
+                "recent": 1.0,
+                "prior": 4.0,
+                "pct_change": -75.0
+              },
+              "15": {
+                "recent": 3.0,
+                "prior": 3.0,
+                "pct_change": 0.0
+              },
+              "16": {
+                "recent": 4.0,
+                "prior": 1.0,
+                "pct_change": 300.0
+              },
+              "17": {
+                "recent": 0.0,
+                "prior": 1.0,
+                "pct_change": -100.0
+              },
+              "18": {
+                "recent": 0.0,
+                "prior": 2.0,
+                "pct_change": -100.0
+              },
+              "19": {
+                "recent": 0.0,
+                "prior": 2.0,
+                "pct_change": -100.0
+              },
+              "20": {
+                "recent": 0.0,
+                "prior": 4.0,
+                "pct_change": -100.0
+              },
+              "21": {
+                "recent": 2.0,
+                "prior": 4.0,
+                "pct_change": -50.0
+              },
+              "22": {
+                "recent": 0.0,
+                "prior": 4.0,
+                "pct_change": -100.0
+              },
+              "23": {
+                "recent": 0.0,
+                "prior": 0.0,
+                "pct_change": 0.0
+              }
+            },
+            "drift_summary": {
+              "drift_detected": true,
+              "threshold": 20.0,
+              "max_pct_change": 22.448979591836725
+            }
+          },
+          "overall_drift_detected": true,
+          "detection_date": "2026-12-21T06:03:47.043721"
+        }
       }
     ]
   },
   "drift": {
     "feature_drift": {
       "session_duration": {
-        "recent_mean": 24.82843425925926,
-        "recent_std": 25.91369394424564,
+        "recent_mean": 24.838155263157894,
+        "recent_std": 25.353093492132388,
         "prior_mean": 20.449720748299317,
         "prior_std": 37.73089011700083,
-        "mean_pct_change": 21.412094399010783,
-        "std_pct_change": -31.319685637181895
+        "mean_pct_change": 21.459630519519628,
+        "std_pct_change": -32.80547208530138
       },
       "sessions_per_day": {
-        "recent_mean": 4.5,
-        "recent_std": 1.8708286933869707,
+        "recent_mean": 4.75,
+        "recent_std": 2.277608394786075,
         "prior_mean": 3.5,
         "prior_std": 1.5923926292577109,
-        "mean_pct_change": 28.57142857142857,
-        "std_pct_change": 17.485390161536476
+        "mean_pct_change": 35.714285714285715,
+        "std_pct_change": 43.030578824506065
       },
       "tracks_per_day": {
-        "recent_mean": 19.625,
-        "recent_std": 12.06169038733792,
+        "recent_mean": 20.625,
+        "recent_std": 13.085655314121643,
         "prior_mean": 12.821428571428571,
         "prior_std": 10.889226561241198,
-        "mean_pct_change": 53.06406685236769,
-        "std_pct_change": 10.767191035127844
+        "mean_pct_change": 60.863509749303624,
+        "std_pct_change": 20.17065895844569
       },
       "start_hour_entropy": {
-        "recent": 3.3571159756412006,
+        "recent": 3.4355389501994584,
         "prior": 3.9362046475143404,
-        "change": -0.5790886718731398,
-        "pct_change": -14.711853771089531
+        "change": -0.500665697314882,
+        "pct_change": -12.719503738989932
       },
       "drift_summary": {
         "drift_detected": true,
         "threshold": 20.0,
-        "max_pct_change": 53.06406685236769
+        "max_pct_change": 60.863509749303624
       }
     },
     "label_drift": {
       "session_start_rate": {
-        "recent": 4.5,
+        "recent": 4.75,
         "prior": 3.5,
-        "pct_change": 28.57142857142857
+        "pct_change": 35.714285714285715
       },
       "days_with_sessions": {
         "recent": 1.1428571428571428,
@@ -3354,14 +3380,14 @@
           "pct_change": 33.33333333333333
         },
         "16": {
-          "recent": 4.0,
+          "recent": 5.0,
           "prior": 1.0,
-          "pct_change": 300.0
+          "pct_change": 400.0
         },
         "17": {
-          "recent": 0.0,
+          "recent": 1.0,
           "prior": 1.0,
-          "pct_change": -100.0
+          "pct_change": 0.0
         },
         "18": {
           "recent": 0.0,
@@ -3397,10 +3423,10 @@
       "drift_summary": {
         "drift_detected": true,
         "threshold": 20.0,
-        "max_pct_change": 28.57142857142857
+        "max_pct_change": 35.714285714285715
       }
     },
     "overall_drift_detected": true,
-    "detection_date": "2026-12-21T15:58:21.469985"
+    "detection_date": "2026-12-21T22:55:52.363921"
   }
 }
