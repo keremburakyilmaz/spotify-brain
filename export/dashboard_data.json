@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-23T06:02:01.651433",
+  "generated_at": "2026-12-23T11:14:56.863874",
   "next_prediction": {
-    "mood_cluster_id": 1,
-    "mood_label": "High energy, positive",
-    "confidence": 0.457353636384922,
+    "mood_cluster_id": 0,
+    "mood_label": "High energy, negative",
+    "confidence": 0.3841866421387327,
     "cluster_centroid": {
-      "valence": 0.6709030837004406,
-      "energy": 0.760553807426054,
-      "danceability": 0.6216054122089365,
-      "acousticness": 0.07882702164883543,
-      "instrumentalness": 0.06396357807426042,
-      "tempo_norm": 0.511824193832599
+      "valence": 0.2606276892430278,
+      "energy": 0.6051938911022576,
+      "danceability": 0.48903718459495354,
+      "acousticness": 0.11208315664010621,
+      "instrumentalness": 0.12886123725763612,
+      "tempo_norm": 0.4620161832669323
     },
     "model_version": "1c1c7537",
     "prediction_source": "contextual_transition_baseline",
@@ -18,46 +18,40 @@
     "validation_reliability": 0.5661375661375662,
     "validation_log_loss": 0.9324761226866104,
     "predictability": "low",
-    "normalized_entropy": 0.9625562116453567,
+    "normalized_entropy": 0.9947810150781929,
     "abstained": true,
     "context_level": "seq2",
-    "switch_probability": 0.6817332825790565,
+    "switch_probability": 0.6158133578612672,
     "recent_window_size": 3,
     "mood_distribution": [
       {
-        "mood_cluster_id": 1,
-        "mood_label": "High energy, positive",
-        "probability": 0.457353636384922
-      },
-      {
         "mood_cluster_id": 0,
         "mood_label": "High energy, negative",
-        "probability": 0.3182667174209435
+        "probability": 0.3841866421387327
+      },
+      {
+        "mood_cluster_id": 1,
+        "mood_label": "High energy, positive",
+        "probability": 0.3117184116255239
       },
       {
         "mood_cluster_id": 2,
         "mood_label": "Medium energy, negative, acoustic",
-        "probability": 0.2243796461941345
+        "probability": 0.3040949462357433
       }
     ],
     "recommended_tracks": [
       {
-        "track_id": "4F1J5Y890NaaTUOumYzYUX",
-        "track_name": "Dreams",
-        "artist_name": "Prospa, Rohan Pinnock-Hamilton",
-        "image_url": "https://i.scdn.co/image/ab67616d00001e02769df37ccc6cc044169ea2f7"
+        "track_id": "0Psz3az3RIYfJpnsajBT8N",
+        "track_name": "Nan\u00e3",
+        "artist_name": "Polo & Pan",
+        "image_url": "https://i.scdn.co/image/ab67616d00001e024ee9468123f381eb8d5e05bb"
       },
       {
-        "track_id": "6Dy1jexKYriXAVG6evyUTJ",
-        "track_name": "OUT OUT (feat. Charli XCX & Saweetie)",
-        "artist_name": "Joel Corry, Jax Jones, Charli xcx, Saweetie",
-        "image_url": "https://i.scdn.co/image/ab67616d00001e0285de06a7fcb01ba6925a540d"
-      },
-      {
-        "track_id": "6vvPecFTmWxDfEJ6cYT1wa",
-        "track_name": "Rockstar",
-        "artist_name": "LISA",
-        "image_url": "https://i.scdn.co/image/ab67616d00001e0283b619e9b866341866fb13e3"
+        "track_id": "48BdA5qBxXVoe59xvu0bwc",
+        "track_name": "RAPPEL",
+        "artist_name": "Gazo",
+        "image_url": "https://i.scdn.co/image/ab67616d00001e02727b42d784eb74b9208a227a"
       }
     ]
   },
@@ -111,11 +105,11 @@
     "6": 0.3235294117647059,
     "7": 0.9411764705882353,
     "8": 1.0,
-    "9": 0.7156862745098039,
+    "9": 0.7254901960784313,
     "10": 0.803921568627451,
     "11": 0.5098039215686274,
     "12": 0.43137254901960786,
-    "13": 0.4019607843137255,
+    "13": 0.4117647058823529,
     "14": 0.5392156862745098,
     "15": 0.39215686274509803,
     "16": 0.5098039215686274,
@@ -167,37 +161,212 @@
   ],
   "mood_trajectory": [
     {
-      "time": "2026-12-22T06:00:00+00:00",
-      "valence": 0.79,
-      "energy": 0.828
-    },
-    {
-      "time": "2026-12-22T06:45:00+00:00",
-      "valence": 0.539,
-      "energy": 0.57
-    },
-    {
-      "time": "2026-12-22T07:00:00+00:00",
-      "valence": 0.23833333333333337,
-      "energy": 0.547
-    },
-    {
-      "time": "2026-12-22T07:45:00+00:00",
-      "valence": 0.21863333333333335,
-      "energy": 0.3726666666666667
-    },
-    {
-      "time": "2026-12-22T08:30:00+00:00",
-      "valence": 0.2065,
-      "energy": 0.24065
-    },
-    {
       "time": "2026-12-22T21:30:00+00:00",
       "valence": 0.201,
       "energy": 0.36
+    },
+    {
+      "time": "2026-12-23T06:45:00+00:00",
+      "valence": 0.274,
+      "energy": 0.842
+    },
+    {
+      "time": "2026-12-23T07:00:00+00:00",
+      "valence": 0.4096666666666667,
+      "energy": 0.7756666666666666
+    },
+    {
+      "time": "2026-12-23T07:15:00+00:00",
+      "valence": 0.761,
+      "energy": 0.8109999999999999
+    },
+    {
+      "time": "2026-12-23T07:45:00+00:00",
+      "valence": 0.7525,
+      "energy": 0.5365
+    },
+    {
+      "time": "2026-12-23T08:00:00+00:00",
+      "valence": 0.55125,
+      "energy": 0.5235
+    },
+    {
+      "time": "2026-12-23T08:15:00+00:00",
+      "valence": 0.8029999999999999,
+      "energy": 0.6579999999999999
+    },
+    {
+      "time": "2026-12-23T08:30:00+00:00",
+      "valence": 0.308,
+      "energy": 0.495
+    },
+    {
+      "time": "2026-12-23T10:30:00+00:00",
+      "valence": 0.396,
+      "energy": 0.574
     }
   ],
   "recently_played": [
+    {
+      "track_id": "40iocOzytrqaRn5RbGPDNp",
+      "track_name": "Cherry Flavoured",
+      "artist_name": "The Neighbourhood",
+      "played_at": "2026-12-23T10:32:17.678000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e025aa30ba7fff59083baccc773",
+      "mood_cluster_id": 0
+    },
+    {
+      "track_id": "4U45aEWtQhrm8A5mxPaFZ7",
+      "track_name": "Vienna",
+      "artist_name": "Billy Joel",
+      "played_at": "2026-12-23T08:30:21.331000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e026ce61113662ecf693b605ee5",
+      "mood_cluster_id": 2
+    },
+    {
+      "track_id": "6K4t31amVTZDgR3sKmwUJJ",
+      "track_name": "The Less I Know The Better",
+      "artist_name": "Tame Impala",
+      "played_at": "2026-12-23T08:26:53.106000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e029e1cfc756886ac782e363d79",
+      "mood_cluster_id": 1
+    },
+    {
+      "track_id": "0pUVeEgZuNyFzIMKp67RbS",
+      "track_name": "Eyes Without A Face",
+      "artist_name": "Billy Idol",
+      "played_at": "2026-12-23T08:23:22.826000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02ea07dca8b4ca808c1e5b17fb",
+      "mood_cluster_id": 1
+    },
+    {
+      "track_id": "1BkY0N8ChFk2mdLbAUu8ZK",
+      "track_name": "Pass The Dutchie",
+      "artist_name": "Musical Youth",
+      "played_at": "2026-12-23T08:17:42.126000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e0292a9d95df51a8d84f90166a6",
+      "mood_cluster_id": 1
+    },
+    {
+      "track_id": "0pQskrTITgmCMyr85tb9qq",
+      "track_name": "Starman - 2012 Remaster",
+      "artist_name": "David Bowie",
+      "played_at": "2026-12-23T08:14:11.226000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02c41f4e1133b0e6c5fcf58680",
+      "mood_cluster_id": 0
+    },
+    {
+      "track_id": "20A2Xe76p9wxUFLbbzZjTM",
+      "track_name": "Time in a Bottle",
+      "artist_name": "Jim Croce",
+      "played_at": "2026-12-23T08:10:02.931000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02d304904d87ec572f712abc59",
+      "mood_cluster_id": 2
+    },
+    {
+      "track_id": "3ej9CjmXF3FvJDmWP0us2m",
+      "track_name": "Suivre le soleil",
+      "artist_name": "Vanille",
+      "played_at": "2026-12-23T08:07:40.330000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e0298a00e713762710e1c8f5fcc",
+      "mood_cluster_id": 2
+    },
+    {
+      "track_id": "2Lhdl74nwwVGOE2Gv35QuK",
+      "track_name": "Cupid's Chokehold / Breakfast in America",
+      "artist_name": "Gym Class Heroes",
+      "played_at": "2026-12-23T08:05:07.687000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02faa6560290393ee2057a6581",
+      "mood_cluster_id": 1
+    },
+    {
+      "track_id": "754kgU5rWscRTfvlsuEwFp",
+      "track_name": "Kiss Me",
+      "artist_name": "Sixpence None The Richer",
+      "played_at": "2026-12-23T07:57:03.694000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02cfc5eea6cfd77e89ed3ac5a4",
+      "mood_cluster_id": 0
+    },
+    {
+      "track_id": "7yNf9YjeO5JXUE3JEBgnYc",
+      "track_name": "Babydoll",
+      "artist_name": "Dominic Fike",
+      "played_at": "2026-12-23T07:53:40.977000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e027b1b6f41c1645af9757d5616",
+      "mood_cluster_id": 1
+    },
+    {
+      "track_id": "43iIQbw5hx986dUEZbr3eN",
+      "track_name": "From The Start",
+      "artist_name": "Laufey",
+      "played_at": "2026-12-23T07:52:09.026000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e0274c732f8aa0e0ccbb3d17d96",
+      "mood_cluster_id": 2
+    },
+    {
+      "track_id": "3qhlB30KknSejmIvZZLjOD",
+      "track_name": "End of Beginning",
+      "artist_name": "Djo",
+      "played_at": "2026-12-23T07:49:25.508000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02987466cc3363ea26094ca3c4",
+      "mood_cluster_id": 1
+    },
+    {
+      "track_id": "5ruzrDWcT0vuJIOMW7gMnW",
+      "track_name": "The Adults Are Talking",
+      "artist_name": "The Strokes",
+      "played_at": "2026-12-23T07:23:45.526000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02e3f1ba3de4659708c25d0f39",
+      "mood_cluster_id": 1
+    },
+    {
+      "track_id": "5hM5arv9KDbCHS0k9uqwjr",
+      "track_name": "Borderline",
+      "artist_name": "Tame Impala",
+      "played_at": "2026-12-23T07:18:42.462000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e0258267bd34420a00d5cf83a49",
+      "mood_cluster_id": 1
+    },
+    {
+      "track_id": "3zEN0ii6s4DHHBpnTp3RP7",
+      "track_name": "We Are The People",
+      "artist_name": "Empire Of The Sun",
+      "played_at": "2026-12-23T07:14:50.708000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02f3aa0e6ca22a382007f61e4d",
+      "mood_cluster_id": 1
+    },
+    {
+      "track_id": "0pxPNTroZcxXA0w6IDgMQJ",
+      "track_name": "A Little Death",
+      "artist_name": "The Neighbourhood",
+      "played_at": "2026-12-23T07:08:15.628000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02354be6d543058b65075b9d16",
+      "mood_cluster_id": 0
+    },
+    {
+      "track_id": "5fVl28RgREvxVtGSf9OsbK",
+      "track_name": "Meddle About",
+      "artist_name": "Chase Atlantic",
+      "played_at": "2026-12-23T07:04:51.929000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e0259f568f60df2311353f97db5",
+      "mood_cluster_id": 0
+    },
+    {
+      "track_id": "7bn5nXdatftk0CHSrd7NHQ",
+      "track_name": "how could u love somebody like me?",
+      "artist_name": "Artemas",
+      "played_at": "2026-12-23T06:59:15.426000+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02cdf29bf84879539c80385754",
+      "mood_cluster_id": 0
+    },
+    {
+      "track_id": "0CRvTAUyG3WOb3DIelsJ12",
+      "track_name": "makes me want you",
+      "artist_name": "sombr",
+      "played_at": "2026-12-23T06:57:15+00:00",
+      "image_url": "https://i.scdn.co/image/ab67616d00001e02e9131ffc7a6c478824849928",
+      "mood_cluster_id": 0
+    },
     {
       "track_id": "53YGeh1axUhKgrJIpw8yuS",
       "track_name": "D\u00fc\u015f\u00fcn\u00fcr\u00fcm",
@@ -236,166 +405,6 @@
       "artist_name": "Radiohead",
       "played_at": "2026-12-22T07:52:41.158000+00:00",
       "image_url": "https://i.scdn.co/image/ab67616d00001e026c7112082b63beefffe40151",
-      "mood_cluster_id": 2
-    },
-    {
-      "track_id": "0mO6oS60RST2sWmN2FKknP",
-      "track_name": "One More Hour",
-      "artist_name": "Tame Impala",
-      "played_at": "2026-12-22T07:48:35.739000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e0258267bd34420a00d5cf83a49",
-      "mood_cluster_id": 0
-    },
-    {
-      "track_id": "7ghKr0pCYyPPyp7t1FH8k4",
-      "track_name": "Les",
-      "artist_name": "Childish Gambino",
-      "played_at": "2026-12-22T07:08:50.543000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e026182cfe2e2a090d125c81dc0",
-      "mood_cluster_id": 0
-    },
-    {
-      "track_id": "0mO6oS60RST2sWmN2FKknP",
-      "track_name": "One More Hour",
-      "artist_name": "Tame Impala",
-      "played_at": "2026-12-22T07:08:38.247000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e0258267bd34420a00d5cf83a49",
-      "mood_cluster_id": 0
-    },
-    {
-      "track_id": "5v8aEcHcaJIGYpfVVPtJjI",
-      "track_name": "Wires",
-      "artist_name": "The Neighbourhood",
-      "played_at": "2026-12-22T07:00:07.243000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e02ee14a6d816e596e176575962",
-      "mood_cluster_id": 0
-    },
-    {
-      "track_id": "1k5iH4KDKi56MFvlnrALNV",
-      "track_name": "Rock 'n' Roll Suicide - 2012 Remaster",
-      "artist_name": "David Bowie",
-      "played_at": "2026-12-22T06:57:00.243000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e02c41f4e1133b0e6c5fcf58680",
-      "mood_cluster_id": 0
-    },
-    {
-      "track_id": "0YJ9FWWHn9EfnN0lHwbzvV",
-      "track_name": "Jigsaw Falling Into Place",
-      "artist_name": "Radiohead",
-      "played_at": "2026-12-22T06:51:24.709000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e02de3c04b5fc750b68899b20a9",
-      "mood_cluster_id": 1
-    },
-    {
-      "track_id": "2x8evxqUlF0eRabbW2JBJd",
-      "track_name": "Fluorescent Adolescent",
-      "artist_name": "Arctic Monkeys",
-      "played_at": "2026-12-22T06:05:53.888000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e02b1f8da74f225fa1225cdface",
-      "mood_cluster_id": 1
-    },
-    {
-      "track_id": "3oEkrIfXfSh9zGnE7eBzSV",
-      "track_name": "The Winner Takes It All",
-      "artist_name": "ABBA",
-      "played_at": "2026-12-22T05:53:06.050000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e024d08fc99eff4ed52dfce91fa",
-      "mood_cluster_id": 2
-    },
-    {
-      "track_id": "5DbtYgRjkUIapSm2Ilr81D",
-      "track_name": "Oyunbozan",
-      "artist_name": "mor ve \u00f6tesi",
-      "played_at": "2026-12-22T05:43:43.797000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e027da7e8530ec24f3755115ca0",
-      "mood_cluster_id": 1
-    },
-    {
-      "track_id": "5ncofiedz9Ej6YkvvXMKVn",
-      "track_name": "Not The Same Anymore",
-      "artist_name": "The Strokes",
-      "played_at": "2026-12-22T05:34:34.636000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e02e3f1ba3de4659708c25d0f39",
-      "mood_cluster_id": 0
-    },
-    {
-      "track_id": "3aMIgXaB04SzL68n4lMWLL",
-      "track_name": "Tom Tom",
-      "artist_name": "Holy Fuck",
-      "played_at": "2026-12-21T17:49:13.369000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e02fdf976de3668b6f65c3f6f91",
-      "mood_cluster_id": 0
-    },
-    {
-      "track_id": "44Xyja7xYPlVC6v2CeweSi",
-      "track_name": "GOSSIP (feat. Tom Morello)",
-      "artist_name": "M\u00e5neskin, Tom Morello",
-      "played_at": "2026-12-21T17:38:55.999000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e0246e72dff16a10e1b5062fdf7",
-      "mood_cluster_id": 1
-    },
-    {
-      "track_id": "3uwnnTQcHM1rDqSfA4gQNz",
-      "track_name": "Cool for the Summer",
-      "artist_name": "Demi Lovato",
-      "played_at": "2026-12-21T17:33:16.559000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e02ed164cf1c10f028e8f528784",
-      "mood_cluster_id": 0
-    },
-    {
-      "track_id": "2PnlsTsOTLE5jnBnNe2K0A",
-      "track_name": "The Emptiness Machine",
-      "artist_name": "Linkin Park",
-      "played_at": "2026-12-21T17:24:45.362000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e02263d80522efd7277ab2bb822",
-      "mood_cluster_id": 1
-    },
-    {
-      "track_id": "6vN1m5odSN3tIFmcR6Y73v",
-      "track_name": "Headlock - 20th Anniversary Remaster",
-      "artist_name": "Imogen Heap",
-      "played_at": "2026-12-21T16:52:00.921000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e02c8cb2bce57487ea8e70b0727",
-      "mood_cluster_id": 2
-    },
-    {
-      "track_id": "1ACA277B6f46DYCgZW8di3",
-      "track_name": "if u think i'm pretty",
-      "artist_name": "Artemas",
-      "played_at": "2026-12-21T16:41:07.685000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e0298921aa7be90fbd895fdbd3c",
-      "mood_cluster_id": 2
-    },
-    {
-      "track_id": "4Dku5HwdwweHyc9LrOL4AB",
-      "track_name": "Bang Bang Bang Bang - Remastered 2021",
-      "artist_name": "Sohodolls",
-      "played_at": "2026-12-21T16:38:52.485000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e02e2db192cb38dcc2046d5e141",
-      "mood_cluster_id": 0
-    },
-    {
-      "track_id": "0uMZbmAAgOhdMrv25iPEH6",
-      "track_name": "Goth",
-      "artist_name": "Sidewalks and Skeletons",
-      "played_at": "2026-12-21T16:02:13.149000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e02bbaf9de6c418a0aa6cb7b938",
-      "mood_cluster_id": 0
-    },
-    {
-      "track_id": "1lau6K2YSP5APtkzNJxVyB",
-      "track_name": "dirty little secret",
-      "artist_name": "Artemas",
-      "played_at": "2026-12-21T15:49:48.016000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e02c9cd12dd361f5d40ca435868",
-      "mood_cluster_id": 1
-    },
-    {
-      "track_id": "5PigCfYuaTai3cDdVZU4nL",
-      "track_name": "Sometimes",
-      "artist_name": "Mattyeux, Princess Chelsea, Videoclub",
-      "played_at": "2026-12-21T15:40:49.638000+00:00",
-      "image_url": "https://i.scdn.co/image/ab67616d00001e025a0eddf28cebf98043c62c90",
       "mood_cluster_id": 2
     }
   ],
@@ -3167,46 +3176,46 @@
   "drift": {
     "feature_drift": {
       "session_duration": {
-        "recent_mean": 22.02298796296296,
-        "recent_std": 23.109411403953036,
-        "prior_mean": 20.36836715210356,
-        "prior_std": 36.6308392310997,
-        "mean_pct_change": 8.123482842307858,
-        "std_pct_change": -36.91268917384488
+        "recent_mean": 22.48343697916667,
+        "recent_std": 25.153449673348298,
+        "prior_mean": 21.15281507936508,
+        "prior_std": 36.79481749595286,
+        "mean_pct_change": 6.290519227862168,
+        "std_pct_change": -31.638607322580203
       },
       "sessions_per_day": {
-        "recent_mean": 4.5,
-        "recent_std": 2.1213203435596424,
-        "prior_mean": 3.6785714285714284,
-        "prior_std": 1.6914400337449453,
-        "mean_pct_change": 22.330097087378647,
-        "std_pct_change": 25.41504878910294
+        "recent_mean": 4.0,
+        "recent_std": 2.179449471770337,
+        "prior_mean": 3.75,
+        "prior_std": 1.7448905000437298,
+        "mean_pct_change": 6.666666666666667,
+        "std_pct_change": 24.904655719984518
       },
       "tracks_per_day": {
-        "recent_mean": 18.0,
-        "recent_std": 11.779218989389747,
-        "prior_mean": 13.392857142857142,
-        "prior_std": 11.644555090912924,
-        "mean_pct_change": 34.400000000000006,
-        "std_pct_change": 1.1564537882766446
+        "recent_mean": 16.875,
+        "recent_std": 11.084194828673844,
+        "prior_mean": 14.071428571428571,
+        "prior_std": 11.975953798664852,
+        "mean_pct_change": 19.923857868020306,
+        "std_pct_change": -7.44624591062155
       },
       "start_hour_entropy": {
-        "recent": 3.506749918638779,
-        "prior": 3.935952777093977,
-        "change": -0.4292028584551981,
-        "pct_change": -10.904674998974212
+        "recent": 3.5817475629608064,
+        "prior": 3.9251180585623913,
+        "change": -0.34337049560158484,
+        "pct_change": -8.7480297529534
       },
       "drift_summary": {
-        "drift_detected": true,
+        "drift_detected": false,
         "threshold": 20.0,
-        "max_pct_change": 34.400000000000006
+        "max_pct_change": 19.923857868020306
       }
     },
     "label_drift": {
       "session_start_rate": {
-        "recent": 4.5,
-        "prior": 3.6785714285714284,
-        "pct_change": 22.330097087378647
+        "recent": 4.0,
+        "prior": 3.75,
+        "pct_change": 6.666666666666667
       },
       "days_with_sessions": {
         "recent": 1.1428571428571428,
@@ -3240,19 +3249,19 @@
           "pct_change": -80.0
         },
         "5": {
-          "recent": 4.0,
-          "prior": 16.0,
-          "pct_change": -75.0
+          "recent": 3.0,
+          "prior": 17.0,
+          "pct_change": -82.35294117647058
         },
         "6": {
-          "recent": 2.0,
+          "recent": 3.0,
           "prior": 6.0,
-          "pct_change": -66.66666666666666
+          "pct_change": -50.0
         },
         "7": {
-          "recent": 5.0,
-          "prior": 7.0,
-          "pct_change": -28.57142857142857
+          "recent": 4.0,
+          "prior": 8.0,
+          "pct_change": -50.0
         },
         "8": {
           "recent": 1.0,
@@ -3265,14 +3274,14 @@
           "pct_change": -66.66666666666666
         },
         "10": {
-          "recent": 0.0,
-          "prior": 7.0,
-          "pct_change": -100.0
+          "recent": 1.0,
+          "prior": 6.0,
+          "pct_change": -83.33333333333334
         },
         "11": {
-          "recent": 6.0,
-          "prior": 7.0,
-          "pct_change": -14.285714285714285
+          "recent": 5.0,
+          "prior": 8.0,
+          "pct_change": -37.5
         },
         "12": {
           "recent": 1.0,
@@ -3281,23 +3290,23 @@
         },
         "13": {
           "recent": 1.0,
-          "prior": 4.0,
-          "pct_change": -75.0
+          "prior": 3.0,
+          "pct_change": -66.66666666666666
         },
         "14": {
-          "recent": 1.0,
-          "prior": 4.0,
-          "pct_change": -75.0
+          "recent": 0.0,
+          "prior": 5.0,
+          "pct_change": -100.0
         },
         "15": {
-          "recent": 4.0,
-          "prior": 3.0,
-          "pct_change": 33.33333333333333
+          "recent": 3.0,
+          "prior": 4.0,
+          "pct_change": -25.0
         },
         "16": {
-          "recent": 4.0,
-          "prior": 2.0,
-          "pct_change": 100.0
+          "recent": 3.0,
+          "prior": 3.0,
+          "pct_change": 0.0
         },
         "17": {
           "recent": 1.0,
@@ -3316,13 +3325,13 @@
         },
         "20": {
           "recent": 0.0,
-          "prior": 4.0,
+          "prior": 3.0,
           "pct_change": -100.0
         },
         "21": {
           "recent": 2.0,
-          "prior": 5.0,
-          "pct_change": -60.0
+          "prior": 4.0,
+          "pct_change": -50.0
         },
         "22": {
           "recent": 0.0,
@@ -3342,6 +3351,6 @@
       }
     },
     "overall_drift_detected": true,
-    "detection_date": "2026-12-23T06:02:01.633947"
+    "detection_date": "2026-12-23T11:14:56.853148"
   }
 }
